@@ -37,5 +37,6 @@ Com privilégio de root execute as atualizações do sistema e a instalação do
    1. ```git config --global user.email "seuEmail@ufba.br"```
    1. Confirme a configuração executando:
       1. ```cat ~/.gitconfig```
+      1. ```git config --list```
 ---
 
